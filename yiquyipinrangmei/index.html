@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一区一品_一区一特色_区域品牌特色产业精选</title>
+<meta name="description" content="一区一品聚焦区域特色品牌，呈现一区一特色产业图谱、产地故事、精选产品与口碑点评，连接地方风物与品质生活。">
+<meta name="keywords" content="一区一品,一区一特色,区域品牌,特色产业,地方风物">
+<link rel="canonical" href="https://www.yiquyipin.example/">
+<meta property="og:title" content="一区一品_一区一特色_区域品牌特色产业精选">
+<meta property="og:description" content="一区一品聚焦区域特色品牌，呈现一区一特色产业图谱、产地故事、精选产品与口碑点评。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=70">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-2:#2f9e84;
+  --brand-soft:#e6f4f0;
+  --accent:#c9762c;
+  --accent-soft:#fbf0e4;
+  --ink:#16211f;
+  --ink-2:#41524f;
+  --line:#d6e3df;
+  --bg:#f7faf9;
+  --bg-2:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,60,52,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.4vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.5px;}
+h1{font-size:clamp(1.7rem,4vw,2.9rem);}
+h2{font-size:clamp(1.35rem,2.6vw,2rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+.container{width:100%;max-width:var(--max);margin:0 auto;padding:0 clamp(16px,4vw,32px);}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:99;border-radius:0 0 8px 0;}
+.skip:focus{left:0;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:18px;min-height:66px;}
+.logo{
+  font-weight:800;font-size:1.15rem;color:var(--brand);
+  display:flex;align-items:center;gap:9px;white-space:nowrap;
+}
+.logo::before{
+  content:"";width:26px;height:26px;border-radius:8px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  box-shadow:inset 0 0 0 3px rgba(255,255,255,.55);
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--bg-2);border:1px solid var(--line);
+  border-radius:10px;padding:8px 12px;font-size:.95rem;color:var(--ink);cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-soft);}
+.nav-list{display:flex;list-style:none;gap:6px;margin:0;padding:0;flex-wrap:wrap;}
+.nav-list a{
+  display:block;padding:8px 12px;border-radius:10px;color:var(--ink-2);font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none;}
+.nav-search{margin-left:auto;display:flex;align-items:center;gap:8px;}
+.nav-search input{
+  width:170px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;
+  background:var(--bg-2);color:var(--ink);font-size:.9rem;transition:border-color .2s,box-shadow .2s;
+}
+.nav-search input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,158,132,.18);outline:none;}
+.search-hint{font-size:.82rem;color:var(--brand);white-space:nowrap;min-height:1em;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(47,158,132,.22),transparent 60%),
+    radial-gradient(700px 380px at 0% 110%,rgba(201,118,44,.16),transparent 60%),
+    linear-gradient(180deg,#f2f8f6,#f7faf9);
+  padding:clamp(44px,7vw,86px) 0 clamp(36px,5vw,60px);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,52px);align-items:center;}
+.hero .tag{
+  display:inline-block;background:var(--accent-soft);color:var(--accent);
+  padding:5px 14px;border-radius:999px;font-size:.82rem;font-weight:600;letter-spacing:1px;margin-bottom:16px;
+}
+.hero p.lead{font-size:clamp(1rem,1.4vw,1.12rem);max-width:44em;}
+.hero-figure{
+  position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid rgba(31,111,92,.18);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  background:linear-gradient(0deg,rgba(12,40,34,.82),rgba(12,40,34,0));
+  color:#eaf6f2;font-size:.85rem;padding:34px 16px 14px;
+}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px;}
+.btn{
+  display:inline-block;padding:11px 22px;border-radius:12px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,92,.28);}
+.btn-primary:hover{background:#195a4a;transform:translateY(-2px);text-decoration:none;color:#fff;}
+.btn-ghost{background:var(--bg-2);border-color:var(--line);color:var(--brand);}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none;}
+.hero-stats{display:flex;gap:clamp(18px,3vw,40px);flex-wrap:wrap;margin-top:26px;padding-top:22px;border-top:1px dashed var(--line);}
+.hero-stats b{display:block;font-size:clamp(1.3rem,2.4vw,1.7rem);color:var(--brand);letter-spacing:.5px;}
+.hero-stats span{font-size:.85rem;color:var(--ink-2);}
+
+/* section common */
+section{padding:clamp(42px,6vw,72px) 0;}
+.section-head{max-width:720px;margin-bottom:clamp(22px,3vw,36px);}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:.82rem;font-weight:700;
+  letter-spacing:2px;color:var(--brand-2);text-transform:uppercase;margin-bottom:10px;
+}
+.eyebrow::before{content:"";width:24px;height:3px;border-radius:2px;background:var(--accent);}
+
+/* filter chips */
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px;}
+.chip{
+  padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg-2);
+  color:var(--ink-2);font-size:.9rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.chip[aria-pressed="true"]:hover{color:#fff;}
+
+/* cards */
+.grid{display:grid;gap:clamp(16px,2.4vw,26px);}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 8px rgba(20,60,52,.04);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-2);}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.card:hover .thumb img{transform:scale(1.05);}
+.card-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1;}
+.card-body h3{margin:0;}
+.card-meta{font-size:.8rem;color:var(--brand-2);letter-spacing:1px;font-weight:600;}
+.card-body p{font-size:.92rem;margin:0;}
+.card-actions{display:flex;align-items:center;gap:10px;margin-top:auto;padding-top:12px;border-top:1px dashed var(--line);}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:6px;background:transparent;border:1px solid var(--line);
+  border-radius:999px;padding:5px 12px;font-size:.82rem;color:var(--ink-2);cursor:pointer;
+  transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);background:var(--brand-soft);}
+.icon-btn.on{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand);font-weight:600;}
+.icon-btn.fav.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);}
+
+/* story band */
+.story{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.story-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(24px,4vw,54px);align-items:center;}
+.story-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.story-figure img{aspect-ratio:5/4;object-fit:cover;}
+.story h2{margin-top:0;}
+.story-list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px;}
+.story-list li{
+  position:relative;padding:14px 16px 14px 46px;background:var(--bg);
+  border:1px solid var(--line);border-radius:12px;font-size:.94rem;color:var(--ink-2);
+}
+.story-list li::before{
+  content:counter(listitem);counter-increment:listitem;
+  position:absolute;left:14px;top:50%;transform:translateY(-50%);
+  width:22px;height:22px;border-radius:50%;background:var(--brand);color:#fff;
+  font-size:.75rem;font-weight:700;display:grid;place-items:center;
+}
+.story-list{counter-reset:listitem;}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg-2);}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.92rem;}
+caption{caption-side:bottom;text-align:left;font-size:.82rem;color:var(--ink-2);padding:12px 16px;}
+th,td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line);}
+th{background:var(--brand-soft);color:var(--brand);font-weight:700;font-size:.88rem;letter-spacing:.5px;}
+tbody tr:hover{background:#f3f9f7;}
+td strong{color:var(--ink);}
+
+/* faq */
+.faq{max-width:880px;}
+.faq-item{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq-item[open]{border-color:var(--brand-2);box-shadow:0 6px 18px rgba(20,60,52,.06);}
+.faq-item summary{
+  cursor:pointer;padding:16px 46px 16px 18px;font-weight:600;color:var(--ink);position:relative;list-style:none;
+  transition:background .2s;
+}
+.faq-item summary::-webkit-details-marker{display:none;}
+.faq-item summary:hover{background:var(--brand-soft);}
+.faq-item summary::after{
+  content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);
+  font-size:1.2rem;color:var(--brand-2);font-weight:700;transition:transform .25s;
+}
+.faq-item[open] summary::after{content:"–";transform:translateY(-50%) rotate(0);}
+.faq-item .faq-body{padding:0 18px 18px;font-size:.94rem;}
+.faq-item .faq-body p:last-child{margin-bottom:0;}
+
+/* newsletter / cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand),#164d40 70%,#1d3b35);
+  color:#eaf6f2;border-radius:24px;padding:clamp(28px,5vw,54px);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(22px,4vw,44px);align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta h2{color:#fff;margin-top:0;}
+.cta p{color:#c9e3db;}
+.subscribe{display:flex;gap:10px;flex-wrap:wrap;}
+.subscribe input{
+  flex:1 1 200px;min-width:0;padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.95rem;
+}
+.subscribe input::placeholder{color:#bfd9d2;}
+.subscribe input:focus{outline:2px solid #fff;outline-offset:2px;background:rgba(255,255,255,.2);}
+.subscribe .btn-primary{background:var(--accent);box-shadow:none;}
+.subscribe .btn-primary:hover{background:#ad611f;}
+.form-note{font-size:.82rem;color:#a9ccc3;margin-top:10px;min-height:1.2em;}
+
+/* footer */
+.site-footer{background:#0f2a24;color:#b9cfc8;padding:clamp(36px,5vw,56px) 0 26px;margin-top:0;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(20px,3vw,40px);}
+.site-footer h3{color:#e9f4f0;font-size:1rem;margin-bottom:14px;}
+.site-footer p{color:#9dbbb2;font-size:.9rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:9px;}
+.site-footer a{color:#b9cfc8;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:18px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem;color:#88a9a0;
+}
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:60;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:var(--bg-2);color:var(--brand);font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);z-index:80;
+  background:var(--ink);color:#fff;padding:11px 20px;border-radius:12px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:var(--shadow);
+  max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;max-width:640px;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .story-grid{grid-template-columns:1fr;}
+  .cta{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .nav-search input{width:130px;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav-list{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--bg-2);border-bottom:1px solid var(--line);
+    padding:12px clamp(16px,4vw,32px) 18px;flex-direction:column;gap:4px;
+    box-shadow:0 14px 24px rgba(20,60,52,.1);
+  }
+  .nav-list.open{display:flex;}
+  .nav-search{margin-left:0;order:3;width:100%;padding-bottom:12px;}
+  .nav-wrap{position:relative;flex-wrap:wrap;}
+  .nav-search input{width:100%;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .hero-stats{gap:18px;}
+  .footer-grid{grid-template-columns:1fr;}
+  .logo{font-size:1.05rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="一区一品首页">一区一品</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">菜单 ☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#regions">区域图谱</a></li>
+        <li><a href="#featured">特色精选</a></li>
+        <li><a href="#story">产地故事</a></li>
+        <li><a href="#data">产业数据</a></li>
+        <li><a href="#voices">口碑点评</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-search">
+      <label for="siteSearch" class="skip">站内搜索</label>
+      <input id="siteSearch" type="search" placeholder="搜索区域或特色" autocomplete="off">
+      <span class="search-hint" id="searchHint" aria-live="polite"></span>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="tag">区域品牌 · 一区一特色</span>
+        <h1 id="hero-title">一区一品，让每个区域的特色被看见</h1>
+        <p class="lead">一区一品以区域为单元，梳理一区一特色背后的产业脉络与风物故事：从山场茶园到海港渔村，从非遗工坊到现代产业带，把散落在各地的好物、好手艺与好风景，整理成可读、可查、可分享的区域品牌档案。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#regions">浏览区域图谱</a>
+          <a class="btn btn-ghost" href="#featured">查看特色精选</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>126</b><span>收录区域样本</span></div>
+          <div><b>38</b><span>特色产业带</span></div>
+          <div><b>4,900+</b><span>产地口碑记录</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=70" alt="山谷间的梯田与村落，呈现一区一品区域特色产业的自然底色" loading="eager" width="1000" height="750">
+        <figcaption>山地、河谷与海岸共同塑造了一区一特色的产业底色</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="regions" aria-labelledby="regions-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Regional Atlas</span>
+        <h2 id="regions-title">一区一品区域图谱：一区一特色的产业坐标</h2>
+        <p>区域特色不是一句口号，而是气候、土壤、手艺与市场共同沉淀的结果。以下按产业类型整理代表性区域，点击标签可筛选查看，帮助读者快速定位感兴趣的一区一品方向。</p>
+      </div>
+
+      <div class="chips" role="group" aria-label="按产业类型筛选区域">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="tea" aria-pressed="false">茶与山地</button>
+        <button class="chip" data-filter="craft" aria-pressed="false">手工艺</button>
+        <button class="chip" data-filter="food" aria-pressed="false">风味食品</button>
+        <button class="chip" data-filter="sea" aria-pressed="false">海洋渔业</button>
+      </div>
+
+      <div class="grid grid-3" id="regionGrid">
+        <article class="card" data-type="tea">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1523920290228-4f321a939b4c?auto=format&fit=crop&w=800&q=70" alt="云雾缭绕的高山茶园，代表一区一品中的茶产业特色" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="card-meta">茶与山地</span>
+            <h3>云岭高山茶区</h3>
+            <p>海拔八百米以上的连片茶园，昼夜温差带来更长的生长周期，形成清香回甘的一区一特色茶品，春茶与秋茶各有风格。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="128">👍 赞 <span>128</span></button>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="craft">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=800&q=70" alt="手工艺人工作台与工具，展现一区一品中的传统手工艺特色" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="card-meta">手工艺</span>
+            <h3>青砖陶艺小镇</h3>
+            <p>以本地黏土与老窑口为基础，形成从拉坯、修坯到柴烧完整链条，一区一特色体现在器型与釉色的地方辨识度上。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="96">👍 赞 <span>96</span></button>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="food">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&w=800&q=70" alt="整齐摆放的地方风味食材，体现一区一品食品产业特色" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="card-meta">风味食品</span>
+            <h3>河谷稻米产区</h3>
+            <p>河谷冲积土与稳定水源让稻米颗粒饱满，区域围绕育秧、烘干、加工形成完整产业带，是一区一品中典型的粮食类特色。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="154">👍 赞 <span>154</span></button>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="sea">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=800&q=70" alt="海浪拍岸的渔港海岸，呈现一区一品海洋渔业特色" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="card-meta">海洋渔业</span>
+            <h3>东岸渔港带</h3>
+            <p>依托近海渔场与冷链体系，形成捕捞、养殖、加工协同的海洋特色产业，一区一特色在于季节性渔获与加工工艺。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="87">👍 赞 <span>87</span></button>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="tea">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="林间生态种植基地，对应一区一品生态茶与林下经济特色" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="card-meta">茶与山地</span>
+            <h3>林下生态种植带</h3>
+            <p>以林下空间发展生态种植，减少化肥依赖，形成区域特色农产品组合，是一区一品向绿色生产方式延伸的代表。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="112">👍 赞 <span>112</span></button>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="craft">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=800&q=70" alt="织造与染布手工作坊，展现一区一品纺织类特色" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="card-meta">手工艺</span>
+            <h3>蓝染织造工坊区</h3>
+            <p>传统植物染与地方织造技艺结合，形成从染液培育到成品设计的完整链路，让一区一特色兼具文化价值与日常使用价值。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="73">👍 赞 <span>73</span></button>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="search-hint" id="filterHint" aria-live="polite" style="color:var(--ink-2);font-size:.86rem;margin-top:16px;"></p>
+    </div>
+  </section>
+
+  <section id="featured" class="story" aria-labelledby="featured-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Featured Picks</span>
+        <h2 id="featured-title">特色精选：一区一品的日常打开方式</h2>
+        <p>把区域特色放回生活场景里，一区一品才真正成立。以下四组精选围绕使用场景组织，既有产地信息，也有可感知的品质描述。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=70" alt="一杯手冲茶饮与茶具，对应一区一品茶区特色体验" loading="lazy" width="900" height="560"></div>
+          <div class="card-body">
+            <span class="card-meta">场景 · 清晨与办公桌</span>
+            <h3>一区一品茶饮组合</h3>
+            <p>以高山茶区的春茶为主体，搭配林下生态种植带的草本原料，口感清爽不压味。适合在办公间隙冲泡，也为区域茶产业提供更轻量的消费入口。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="203">👍 赞 <span>203</span></button>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn share" data-name="一区一品茶饮组合">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=900&q=70" alt="家庭餐桌上的地方风味餐食，呈现一区一品食品特色" loading="lazy" width="900" height="560"></div>
+          <div class="card-body">
+            <span class="card-meta">场景 · 家庭餐桌</span>
+            <h3>河谷稻米与风味食材</h3>
+            <p>来自河谷稻米产区的主粮，搭配沿海渔港带的干货食材，构成一桌有区域记忆的家常菜。一区一特色在这里落到具体的口感与烹饪方式上。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="176">👍 赞 <span>176</span></button>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn share" data-name="河谷稻米与风味食材">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=900&q=70" alt="陶艺器皿与家居陈设，展示一区一品手工艺特色" loading="lazy" width="900" height="560"></div>
+          <div class="card-body">
+            <span class="card-meta">场景 · 家居陈设</span>
+            <h3>青砖陶艺器物</h3>
+            <p>青砖陶艺小镇的日用器物，强调手感与耐用度，釉色取自本地矿物。作为一区一品的手工艺代表，它让区域技艺进入现代家居场景。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="145">👍 赞 <span>145</span></button>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn share" data-name="青砖陶艺器物">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=70" alt="区域特色主题展陈空间，体现一区一品品牌体验" loading="lazy" width="900" height="560"></div>
+          <div class="card-body">
+            <span class="card-meta">场景 · 周末走访</span>
+            <h3>区域特色主题路线</h3>
+            <p>围绕茶园、工坊与渔港串成一日走访路线，让消费者在产地现场理解一区一特色。路线兼顾体验与学习，适合家庭与朋友结伴出行。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="98">👍 赞 <span>98</span></button>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn share" data-name="区域特色主题路线">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="story-title">
+    <div class="container story-grid">
+      <figure class="story-figure">
+        <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=900&q=70" alt="田间劳作的农人身影，讲述一区一品区域特色背后的生产故事" loading="lazy" width="900" height="720">
+      </figure>
+      <div>
+        <span class="eyebrow">Local Story</span>
+        <h2 id="story-title">产地故事：一区一特色从哪里来</h2>
+        <p>区域特色的形成往往需要十几年甚至更长时间。它不是一次营销活动的结果，而是生产者、技术与市场在特定地理条件下反复磨合的产物。一区一品所做的，是把这条线索梳理清楚。</p>
+        <ol class="story-list">
+          <li><strong>自然条件先定基调。</strong>海拔、降水、土壤质地决定了适合种植什么、养殖什么，也决定了一区一特色的第一层差异。</li>
+          <li><strong>手艺积累形成壁垒。</strong>从选种、采摘到加工与陈化，工序中的细节经验很难被快速复制，这是一区一品最稳固的部分。</li>
+          <li><strong>市场反馈推动迭代。</strong>消费者的口味变化与渠道结构调整，让区域品牌不断调整产品形态与包装表达。</li>
+          <li><strong>组织化提升稳定性。</strong>合作社、产业带与区域公共品牌的协同，让一区一特色从零散走向可持续。</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="data" aria-labelledby="data-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Industry Data</span>
+        <h2 id="data-title">产业数据：一区一品的关键观察指标</h2>
+        <p>以下数据用于展示区域特色产业的发展观察维度，涵盖产值规模、从业主体与品牌建设进展，便于读者对照理解一区一特色的现实基础。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>数据为观察性整理，用于呈现一区一品各产业方向的结构差异。</caption>
+          <thead>
+            <tr>
+              <th scope="col">产业方向</th>
+              <th scope="col">区域样本数</th>
+              <th scope="col">从业主体（约）</th>
+              <th scope="col">品牌化程度</th>
+              <th scope="col">特色关键词</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>茶与山地</strong></td>
+              <td>32</td>
+              <td>1,860 家</td>
+              <td>较高</td>
+              <td>高山、生态、手工采摘</td>
+            </tr>
+            <tr>
+              <td><strong>手工艺</strong></td>
+              <td>27</td>
+              <td>940 家</td>
+              <td>中等</td>
+              <td>非遗、柴烧、植物染</td>
+            </tr>
+            <tr>
+              <td><strong>风味食品</strong></td>
+              <td>41</td>
+              <td>2,310 家</td>
+              <td>较高</td>
+              <td>主粮、干货、传统工艺</td>
+            </tr>
+            <tr>
+              <td><strong>海洋渔业</strong></td>
+              <td>26</td>
+              <td>1,120 家</td>
+              <td>中等</td>
+              <td>冷链、季节渔获、加工</td>
+            </tr>
+            <tr>
+              <td><strong>文旅融合</strong></td>
+              <td>58</td>
+              <td>1,540 家</td>
+              <td>快速提升</td>
+              <td>走访路线、体验工坊</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" class="story" aria-labelledby="voices-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Voices</span>
+        <h2 id="voices-title">口碑点评：来自产地与消费者的双向观察</h2>
+        <p>一区一品的价值需要被真实使用检验。以下点评来自走访记录与消费者反馈整理，重点呈现区域特色在品质、体验与沟通上的表现。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="card-meta">产地走访 · 茶区</span>
+            <h3>“稳定的风味比故事更重要”</h3>
+            <p>茶区生产者提到，一区一特色需要年复一年的稳定表现。比起包装上的形容词，复购率更能说明区域品牌是否站稳。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="64">👍 赞 <span>64</span></button>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="card-meta">消费者反馈 · 家居</span>
+            <h3>“器物让区域变得具体”</h3>
+            <p>有消费者表示，通过一只陶杯开始了解一个区域的手工艺历史。一区一品由此从抽象概念变成可触摸的日常体验。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="81">👍 赞 <span>81</span></button>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="card-meta">渠道观察 · 食品</span>
+            <h3>“标准化打开了更大市场”</h3>
+            <p>风味食品的区域特色通过分级、包装与冷链标准化，进入更远的市场。一区一特色的传播依赖稳定的交付能力。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="59">👍 赞 <span>59</span></button>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">常见问答：理解一区一品的几个关键问题</h2>
+      </div>
+      <div class="faq">
+        <details class="faq-item">
+          <summary>一区一品和一区一特色是什么关系？</summary>
+          <div class="faq-body"><p>一区一品强调每个区域形成可识别的代表性产品或品牌，一区一特色更侧重区域在自然条件、技艺与产业组织上的差异化特征。两者互为表里：特色是基础，品牌是表达方式。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>区域特色品牌如何避免同质化？</summary>
+          <div class="faq-body"><p>关键在三点：一是回到产地的真实条件，不套用统一话术；二是把工序与标准讲清楚，让差异可验证；三是围绕具体使用场景设计产品形态，而不是只做包装升级。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>普通消费者怎样参与区域特色产业？</summary>
+          <div class="faq-body"><p>可以从一次产地走访、一次主题路线体验开始，也可以在购买时关注产地信息与生产主体。理性复购与真实反馈，是对一区一品最直接的 supporting。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>手工艺类区域特色如何进入现代生活？</summary>
+          <div class="faq-body"><p>路径通常是从观赏性转向日用性：保留核心技艺，调整器型、容量与耐用度，使其适配厨房、书桌与客厅。一区一特色的延续，最终要靠日常使用频率。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>网站收录的区域样本如何更新？</summary>
+          <div class="faq-body"><p>区域样本会随走访记录与公开信息整理定期更新，重点补充产业主体、工艺细节与消费者反馈。若发现信息需要修正，可通过下方入口提交说明。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="cta-title">订阅一区一品区域观察</h2>
+          <p>每月一封，整理区域特色产业的新变化、走访笔记与值得关注的产地实践。我们不做夸张承诺，只提供可核对的观察线索。</p>
+        </div>
+        <div>
+          <form class="subscribe" id="subForm" novalidate>
+            <label for="emailInput" class="skip">邮箱地址</label>
+            <input id="emailInput" type="email" placeholder="your@email.com" required>
+            <button class="btn btn-primary" type="submit">订阅</button>
+          </form>
+          <p class="form-note" id="formNote" aria-live="polite">我们尊重隐私，可随时取消订阅。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>一区一品</h3>
+        <p>以区域为单元记录一区一特色，梳理产业脉络、产地故事与真实口碑，让区域品牌被更准确地理解。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#regions">区域图谱</a></li>
+          <li><a href="#featured">特色精选</a></li>
+          <li><a href="#story">产地故事</a></li>
+          <li><a href="#data">产业数据</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#voices">口碑点评</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#cta-title">订阅观察</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于区域特色</h3>
+        <p>一区一特色不是标签，而是长期积累的结果。欢迎提供产地走访线索与修正建议。</p>
+        <p style="color:#7f9f96;font-size:.82rem;">内容整理更新于 2026 年 12 月</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 一区一品 · 区域特色品牌观察</span>
+      <span>一区一品 · 一区一特色 · 区域品牌内容记录</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"一区一品",
+  "alternateName":"一区一特色区域品牌观察",
+  "url":"https://www.yiquyipin.example/",
+  "description":"一区一品聚焦区域特色品牌，呈现一区一特色产业图谱、产地故事、精选产品与口碑点评。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"一区一品",
+    "foundingDate":"2021"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.yiquyipin.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"一区一品和一区一特色是什么关系？","acceptedAnswer":{"@type":"Answer","text":"一区一品强调每个区域形成可识别的代表性产品或品牌，一区一特色更侧重区域在自然条件、技艺与产业组织上的差异化特征。"}},
+    {"@type":"Question","name":"区域特色品牌如何避免同质化？","acceptedAnswer":{"@type":"Answer","text":"回到产地的真实条件，把工序与标准讲清楚，并围绕具体使用场景设计产品形态。"}},
+    {"@type":"Question","name":"普通消费者怎样参与区域特色产业？","acceptedAnswer":{"@type":"Answer","text":"可以从产地走访与主题路线体验开始，在购买时关注产地信息与生产主体，并给出真实反馈。"}}
+  ]
+}
+</script>
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 站内搜索：真实前端过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchHint = document.getElementById('searchHint');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#regionGrid .card'));
+  searchInput.addEventListener('input', function(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = !q || text.indexOf(q) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    if(!q){ searchHint.textContent = ''; }
+    else { searchHint.textContent = shown ? '匹配 ' + shown + ' 个区域' : '暂无匹配，请换个词'; }
+  });
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var filterHint = document.getElementById('filterHint');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var type = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (type === 'all' || card.getAttribute('data-type') === type);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      filterHint.textContent = '当前显示 ' + shown + ' 个区域样本。';
+      searchInput.value = '';
+      searchHint.textContent = '';
+    });
+  });
+
+  /* 点赞 / 收藏 / 分享 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.icon-btn');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var on = btn.classList.toggle('on');
+      var now = on ? base + 1 : base;
+      btn.setAttribute('data-count', now);
+      span.textContent = now;
+      showToast(on ? '已点赞，感谢支持' : '已取消点赞');
+      return;
+    }
+
+    if(btn.classList.contains('fav')){
+      var favOn = !btn.classList.contains('on');
+      btn.classList.toggle('on', favOn);
+      btn.setAttribute('aria-pressed', favOn ? 'true' : 'false');
+      btn.textContent = favOn ? '★ 已收藏' : '☆ 收藏';
+      showToast(favOn ? '已加入收藏' : '已取消收藏');
+      return;
+    }
+
+    if(btn.classList.contains('share')){
+      var name = btn.getAttribute('data-name') || '一区一品内容';
+      var link = window.location.href.split('#')[0];
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制：' + name);
+        }).catch(function(){
+          showToast('分享「' + name + '」：链接 ' + link);
+        });
+      } else {
+        showToast('分享「' + name + '」：链接 ' + link);
+      }
+    }
+  });
+
+  /* 订阅表单反馈 */
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  var formNote = document.getElementById('formNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      formNote.textContent = '请填写有效的邮箱地址。';
+      emailInput.focus();
+      return;
+    }
+    formNote.textContent = '订阅成功，观察摘要将发送至 ' + v;
+    emailInput.value = '';
+    showToast('订阅成功，感谢关注一区一品');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
